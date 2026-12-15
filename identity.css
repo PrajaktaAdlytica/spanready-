@@ -1,0 +1,49 @@
+/* The Surveyor. Separate name and pictogram keep the engraved detail legible. */
+#theatre header.marquee .logo,#studio .mast.marquee .logo{display:flex;align-items:center;gap:clamp(8px,.85vw,16px);height:auto;line-height:1;flex:none;min-width:0;color:var(--name)}
+#theatre .marquee .logo svg.portrait,#studio .marquee .logo svg.portrait{height:clamp(44px,6.4svh,64px);width:clamp(35px,5svh,50px);color:var(--key);filter:none}
+#theatre .marquee .logo svg.inscription,#studio .marquee .logo svg.inscription{color:inherit;filter:none;width:clamp(132px,12.1vw,214px);height:34px}
+#studio .ticketBrand{gap:1.25cqw}
+#studio .ticketBrand svg.portrait{width:4.35cqw;height:5.55cqw}
+#studio .ticketBrand svg.inscription{width:21cqw;height:3.5cqw}
+#theatre #credits .endTitle,#studio #siteCredits .endTitle{font-size:0;display:block;width:min(100%,110svh,1020px);aspect-ratio:872/112;filter:drop-shadow(0 2px 0 #6e3c17) drop-shadow(0 4px 6px #0d0601)}
+:is(#credits,#siteCredits) .endTitle:before,:is(#credits,#siteCredits) .endTitle:after,:is(#credits,#siteCredits) .endTitle span{
+ content:'';position:absolute;inset:0;padding:0;background-clip:border-box;mask:url(@@NAMEPLATE@@) center/100% 100% no-repeat;-webkit-text-stroke:0
+}
+:is(#credits,#siteCredits) .endTitle:after{background:#915220;transform:translateY(1px)}
+:is(#credits,#siteCredits) .billing p{margin-top:1.8svh}
+:is(#credits,#siteCredits) .finial{width:min(45vw,65svh);margin-bottom:2.3svh}
+@media(max-width:1180px){
+ #theatre .marquee .logo svg.inscription,#studio .marquee .logo svg.inscription{width:128px}
+ #theatre .marquee .logo svg.portrait,#studio .marquee .logo svg.portrait{width:37px;height:48px}
+}
+@media(max-width:980px),(max-aspect-ratio:4/5){
+ #theatre .marquee .logo svg.inscription,#studio .marquee .logo svg.inscription{width:clamp(116px,34vw,158px)}
+ #theatre .marquee .logo svg.portrait,#studio .marquee .logo svg.portrait{width:clamp(30px,4.4svh,39px);height:clamp(39px,5.7svh,51px)}
+ #theatre #credits .finial,#studio #siteCredits .finial{width:min(76vw,52svh)}
+}
+@media(max-width:480px){
+ #studio .mast:has(.smallFlag) .logo svg.inscription{display:none}
+ #studio .mast:has(.smallFlag) .smallFlag{display:block}
+}
+@media(max-height:520px) and (orientation:landscape){
+ #theatre #credits .finial,#studio #siteCredits .finial{width:48svh}
+}
+
+/* Letterhead, signed records and workspace entry. */
+.houseStamp{display:flex;align-items:center;gap:15px;color:#6c301e;min-height:42px;margin-top:-7px}
+.houseStamp .lbl{color:#72523a}
+.houseStamp:before{content:"";order:1;height:1px;flex:1;background:#926c3a59}
+.houseStamp svg{order:2;width:33px;height:44px;flex:none}
+.leafLine .reviewWord{width:min(34%,125px);height:18px}
+.moonStage .observatory{position:absolute;inset:0;pointer-events:none;z-index:1;isolation:isolate;--disc:min(72cqw,510px);color:#170e08}
+.moonStage{container-type:inline-size}
+.moonStage .observatory svg{position:absolute;bottom:calc(50% - var(--disc)*.34);left:45%;transform:translateX(-50%);height:calc(var(--disc)*.47);width:calc(var(--disc)*.37);filter:drop-shadow(0 1px 1px #33160844)}
+.moonStage .observatory:after{content:'';position:absolute;inset:calc(50% + var(--disc)*.324) -2% -3%;background:linear-gradient(#1a100a,#120d09 65%);clip-path:polygon(0 30%,10% 22%,23% 13%,32% 0%,42% 0%,56% 0%,63% 4%,73% 13%,86% 18%,100% 25%,100% 100%,0 100%)}
+.marquee .logo:focus-visible{outline:2px solid currentColor;outline-offset:5px}
+@media(max-width:760px){.moonStage .observatory{--disc:min(72cqw,26.5svh)}.houseStamp svg{height:38px;width:30px}}
+@media(min-width:931px){.login{min-height:calc(100svh - clamp(70px,9.5svh,90px))}}
+@media(min-width:761px) and (max-width:930px){
+ .login .moonStage{height:37svh;min-height:270px}
+ .login .moonStage .globe3d,.login .moonStage img{width:min(33svh,72cqw)}
+ .login .moonStage .observatory{--disc:min(33svh,72cqw)}
+}

@@ -1,0 +1,118 @@
+/* The type is live HTML, with a separate WebGL foreground for the cloth. */
+:is(#theatre #credits,#studio #siteCredits){
+ --gilt:#edc47d;--rule:1px solid #d6a15a66;
+ isolation:isolate;color:#fff1d7;min-height:100svh;padding:6svh 0 4svh;
+ background:radial-gradient(ellipse 62% 54% at 50% 23%,#5a341b80,transparent 78%),
+ radial-gradient(ellipse 56% 68% at 50% 59%,#21160e,#100c09 80%,#0d0806);
+ overflow:hidden;align-items:center;justify-content:center
+}
+#theatre :is(#credits,#siteCredits):before{opacity:.38}
+#theatre :is(#credits,#siteCredits):after{display:none}
+:is(#credits,#siteCredits) .endGlow,:is(#credits,#siteCredits) .endGlow:before,:is(#credits,#siteCredits) .endGlow:after{position:absolute;inset:0;pointer-events:none;z-index:-1}
+:is(#credits,#siteCredits) .endGlow:before,:is(#credits,#siteCredits) .endGlow:after{content:""}
+:is(#credits,#siteCredits) .endGlow:before{
+ background:repeating-conic-gradient(from -4deg at 50% -26%,#ebae5600 -6deg,#ffc98312 -3deg,#ffd57903 0deg,#f2bc5c0c 2deg,#ffc57400 7deg);
+ mask-image:linear-gradient(black,transparent 74%);opacity:.8
+}
+:is(#credits,#siteCredits) .endGlow:after{background:url(@@DUST@@) center/cover;opacity:.42}
+:is(#credits,#siteCredits) .colophon{width:min(66vw,1150px);margin:auto;position:relative;text-align:center}
+:is(#credits,#siteCredits) .billing{display:flex;flex-direction:column;align-items:center}
+:is(#credits,#siteCredits) .finial{color:var(--gilt);width:min(40vw,54svh);height:auto;filter:drop-shadow(0 0 8px #ffb84944);margin-bottom:1.35svh}
+:is(#credits,#siteCredits) .endTitle{font:normal min(14.8vw,21.8svh)/.82 film;text-transform:uppercase;letter-spacing:-.027em;position:relative;display:block;filter:drop-shadow(0 3px 0 #542d10) drop-shadow(0 7px 7px #070302a1)}
+:is(#credits,#siteCredits) .endTitle span{display:block;padding:.045em .055em .075em;background:linear-gradient(112deg,transparent 39%,#fff9ce9c 49%,transparent 60%) var(--shine,100%) 0/300% 100% no-repeat,linear-gradient(#e8ae58 0%,#ffebbc 21%,#ffdf97 45%,#cd883b 78%,#ffd88a 93%);background-clip:text;color:transparent;-webkit-text-stroke:.007em #ffda8d}
+:is(#credits,#siteCredits) .endTitle:after{content:'SpanReady';position:absolute;inset:0;display:block;z-index:-1;padding:.045em .055em .075em;color:#975217;transform:translateY(.027em);-webkit-text-stroke:.008em #be722d}
+:is(#credits,#siteCredits) .billing p{color:#f7e5c7;font-size:clamp(15px,min(1.48vw,2.3svh),24px);max-width:none;margin:.6svh auto 0;letter-spacing:-.025em;text-wrap:balance}
+:is(#credits,#siteCredits) .creditsInner,:is(#credits,#siteCredits) .creditLine{width:100%;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+:is(#credits,#siteCredits) .creditsInner{padding:3.9svh 0 3.55svh;position:relative;border-top:var(--rule);margin-top:4.9svh}
+:is(#credits,#siteCredits) .creditsInner:before,:is(#credits,#siteCredits) .creditLine:before{content:"";width:7px;height:7px;background:var(--gilt);position:absolute;left:50%;top:-1px;box-shadow:0 0 0 5px #22150c;transform:translate(-50%,-50%) rotate(45deg)}
+:is(#credits,#siteCredits) .creditsInner nav{flex-flow:column nowrap;align-items:center;grid-column:auto;gap:0}
+:is(#credits,#siteCredits) .creditsInner b,:is(#credits,#siteCredits) .creditLine{font:400 clamp(11px,min(.97vw,1.6svh),15px)/1.35 var(--mono);letter-spacing:.13em;color:var(--gilt);text-transform:uppercase}
+:is(#credits,#siteCredits) .creditsInner b{margin:0 auto 1.3svh}
+:is(#credits,#siteCredits) .creditsInner :is(a,button){padding:0;min-height:clamp(31px,4.35svh,54px);font:clamp(15px,min(1.37vw,2.25svh),22px)/1.25 var(--face);letter-spacing:-.018em;display:flex;align-items:center;text-align:center;position:relative}
+:is(#credits,#siteCredits) .creditsInner :is(a,button):after{position:absolute;content:'';bottom:8%;height:1px;left:0;right:0;background:currentColor;transform:scaleX(0);transition:transform .36s ease}
+:is(#credits,#siteCredits) .creditsInner :is(a,button):is(:hover,:focus-visible):after{transform:scaleX(1)}
+:is(#credits,#siteCredits) .creditLine{position:relative;border-top:var(--rule);padding:2.9svh 0 0;align-items:center;font-size:clamp(10px,min(.98vw,1.48svh),15px);letter-spacing:.074em}
+:is(#credits,#siteCredits) .creditLine span{margin:0;justify-self:start}
+:is(#credits,#siteCredits) .creditLine button{display:inline-flex;align-items:center;justify-self:center;gap:10px;min-height:40px;letter-spacing:inherit;text-transform:uppercase}
+:is(#credits,#siteCredits) .creditLine button:last-child{justify-self:end}
+:is(#credits,#siteCredits) .creditLine svg{width:15px;height:15px;transform:rotate(-45deg);transition:transform .42s}
+:is(#credits,#siteCredits) .creditLine .replay svg{width:26px;height:26px;transform:none;transition:transform 1.05s cubic-bezier(.12,.65,.3,1)}
+:is(#credits,#siteCredits) .creditLine button:last-child:hover svg{transform:translate(3px,-3px) rotate(-45deg)}
+:is(#credits,#siteCredits) .creditLine .replay:is(:hover,:focus-visible) svg{transform:rotate(360deg)}
+:is(#credits,#siteCredits) :is(a,button):focus-visible{outline:2px solid var(--tonic);outline-offset:4px}
+body:not(.still) #theatre :is(#credits,#siteCredits){position:absolute;visibility:hidden}
+body:not(.still).curtainCall #theatre :is(#credits,#siteCredits){visibility:visible}
+body:not(.still).curtainCall #world{background:transparent;z-index:13;pointer-events:none}
+.curtainCall #world>:not(#auditorium){display:none!important}
+.curtainCall #world:after{opacity:.12}
+#theatre.ending :is(header,.controls){opacity:var(--houseNav);background:transparent}
+#theatre.ending :is(header,.controls)[inert]{pointer-events:none}
+#theatre.ending :is(header,.controls):before{opacity:0}
+:is(#credits,#siteCredits) .endTitle,:is(#credits,#siteCredits) .billing,:is(#credits,#siteCredits) nav{transform-origin:center}
+:is(#credits,#siteCredits) .colophon{transform:scale(var(--pull,1))}
+:is(#credits,#siteCredits) .creditsInner nav,:is(#credits,#siteCredits) .creditLine,:is(#credits,#siteCredits) .billing p{opacity:var(--enter,1);transform:translateY(calc(3svh * (1 - var(--enter,1))))}
+#theatre :is(#credits,#siteCredits).flatCall{box-shadow:inset 0 0 6vw #080302}
+:is(#credits,#siteCredits).flatCall .endGlow{background:linear-gradient(90deg,#460904,transparent 14% 86%,#460904),repeating-linear-gradient(90deg,#160604,#59140e 1.8%,#2f0b07 3.7%);mask-image:linear-gradient(90deg,#000 0%,transparent 15% 85%,#000)}
+.still #theatre :is(#credits,#siteCredits){padding-block:12svh}
+@media(max-width:1100px){
+ :is(#credits,#siteCredits) .colophon{width:73vw}
+ :is(#credits,#siteCredits) .creditsInner :is(a,button){font-size:15px}
+}
+@media(max-width:800px),(max-aspect-ratio:4/5){
+ :is(#credits,#siteCredits) .colophon{width:79vw}
+ :is(#credits,#siteCredits) .endTitle{font-size:min(17vw,16svh)}
+ :is(#credits,#siteCredits) .finial{width:min(59vw,40svh)}
+ :is(#credits,#siteCredits) .creditsInner{grid-template-columns:1fr 1fr;row-gap:2.5svh;margin-top:3.65svh;padding-block:3.05svh}
+ :is(#credits,#siteCredits) .creditsInner nav{align-items:center}
+ :is(#credits,#siteCredits) .creditsInner nav:last-child{grid-column:1/-1;flex-flow:row wrap;gap:0 4vw;justify-content:center}
+ :is(#credits,#siteCredits) .creditsInner nav:last-child b{width:100%;margin-bottom:.6svh}
+ :is(#credits,#siteCredits) .creditsInner b{margin-bottom:.8svh;font-size:11px}
+ :is(#credits,#siteCredits) .creditsInner :is(a,button){font-size:clamp(14px,3.55vw,18px);min-height:clamp(33px,4.72svh,44px)}
+ :is(#credits,#siteCredits) .billing p{font-size:clamp(14px,3.9vw,20px);max-width:28ch;margin-top:1svh}
+ :is(#credits,#siteCredits) .creditLine{font-size:10px;letter-spacing:.04em;padding-top:1.2svh;grid-template-columns:1fr 1fr;row-gap:1svh}
+ :is(#credits,#siteCredits) .creditLine span{grid-area:2/1/3/3;justify-self:center;opacity:.82}
+ :is(#credits,#siteCredits) .creditLine .replay{justify-self:start}
+ :is(#credits,#siteCredits) .creditLine button{gap:6px}
+ :is(#credits,#siteCredits) .creditLine .replay svg{width:22px;height:22px}
+}
+@media(max-height:620px) and (orientation:landscape){
+ #theatre :is(#credits,#siteCredits){padding-block:5svh}
+ :is(#credits,#siteCredits) .colophon{width:74vw}
+ :is(#credits,#siteCredits) .creditsInner{grid-template-columns:repeat(3,minmax(0,1fr));margin-block:3svh 0;padding-block:3svh}
+ :is(#credits,#siteCredits) .creditsInner nav:last-child{grid-column:auto;flex-flow:column nowrap}
+ :is(#credits,#siteCredits) .finial{width:27svh;margin-bottom:.8svh}
+ :is(#credits,#siteCredits) .billing p{display:none}
+ :is(#credits,#siteCredits) .endTitle{font-size:16svh}
+ :is(#credits,#siteCredits) .creditsInner :is(a,button){min-height:clamp(25px,6.6svh,34px);font-size:clamp(12px,1.7vw,16px)}
+ :is(#credits,#siteCredits) .creditLine{display:flex;justify-content:space-between;padding-top:1.45svh;font-size:10px}
+ :is(#credits,#siteCredits) .creditsInner b{font-size:10px}
+}
+@media(forced-colors:active){:is(#credits,#siteCredits) .endTitle span{color:ButtonText;-webkit-text-stroke:0}}
+/* Soft reflected light passes over the raised letters and their two gold rules. */
+.curtainCall #world:after{opacity:.018}
+#theatre :is(#credits,#siteCredits):before{opacity:.175}
+:is(#credits,#siteCredits) .billing{isolation:isolate}
+:is(#credits,#siteCredits) .endGlow{overflow:hidden}
+:is(#credits,#siteCredits) .endGlow:before{inset:-9%;opacity:.88;transform-origin:50% 0}
+:is(#credits,#siteCredits) .endGlow:after{inset:-6%;opacity:.58}
+.curtainCall :is(#credits,#siteCredits) .endGlow:after{animation:creditDust 13s ease-in-out infinite alternate}
+.curtainCall :is(#credits,#siteCredits) .endGlow:before{animation:lampWander 11s ease-in-out infinite alternate}
+:is(#credits,#siteCredits) .endTitle:before{content:'SpanReady';position:absolute;inset:0;padding:.045em .055em .075em;background:linear-gradient(115deg,#fff0 38%,#fffbdcdb 49%,#fff0 59%) 100% 0/300% 100% no-repeat;background-clip:text;color:transparent;z-index:1;opacity:0}
+.curtainCall :is(#credits,#siteCredits) .endTitle:before{animation:brassPass 8s ease-in-out 1.2s infinite}
+:is(#credits,#siteCredits) .finial{transition:filter .5s}
+:is(#credits,#siteCredits) .billing:has(.endTitle:is(:hover,:focus-visible)) .finial{filter:drop-shadow(0 0 9px #ffc16daa)}
+:is(#credits,#siteCredits) .endTitle:hover:before{background-position:0 0;animation:brassPass 1.5s ease-in-out}
+@keyframes creditDust{from{transform:translate(-1.5%,3%)}to{transform:translate(2%,-3%)}}
+@keyframes lampWander{from{transform:rotate(-4deg);opacity:.72}to{transform:rotate(4deg);opacity:1}}
+@keyframes brassPass{0%,40%,100%{opacity:0}0%{background-position:100% 0}18%{opacity:.67}40%,100%{background-position:0 0}}
+@media(max-width:360px) and (orientation:portrait){
+ #theatre :is(#credits,#siteCredits){padding:4svh 0}
+ :is(#credits,#siteCredits) .creditsInner nav:last-child{gap:0 2.8vw}
+ :is(#credits,#siteCredits) .creditsInner :is(a,button){font-size:13px;min-height:32px}
+ :is(#credits,#siteCredits) .creditLine{font-size:9px;row-gap:0}
+ :is(#credits,#siteCredits) .creditsInner{margin-top:3svh;padding-block:2.5svh;row-gap:1.8svh}
+}
+@media(max-width:740px) and (orientation:landscape){
+ :is(#credits,#siteCredits) .creditsInner{width:100%;grid-template-columns:1.16fr 1fr .84fr}
+ :is(#credits,#siteCredits) .creditLine{font-size:9px}
+}

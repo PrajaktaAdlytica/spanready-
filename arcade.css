@@ -1,0 +1,108 @@
+/* Type stays in the page. The models and film share the homepage's camera surface. */
+#programme :is(.roleSwitch,.askPilot,.selectRole){display:none}
+#programme:not(.arcade) #partners{text-align:center}
+#programme:not(.arcade) #partners .overline{justify-content:center}
+#programme:not(.arcade) #partners h2{font:clamp(52px,6vw,92px)/.94 film;letter-spacing:-.025em;color:var(--ivory)}
+#programme:not(.arcade) #partners p{max-width:42ch;margin:22px auto}
+#programme.arcade{position:fixed;inset:0!important;height:100svh;z-index:8;background:none;pointer-events:none;overflow:clip}
+#programme.arcade:before,#programme.arcade:after{display:none}
+#programme.arcade :is(button,a){pointer-events:auto}
+#programme.arcade>section{position:absolute;inset:0;margin:0;width:100%;height:100%;display:block;padding:0;border:none;visibility:hidden}
+#programme.arcade>section[inert] *{pointer-events:none}
+#programme.arcade :is(.billEnd,.questions,.stage:after,.stage>*,.screens h3,.lineup svg){display:none}
+#programme.arcade .paperStack,#programme.arcade .stub{display:block;position:absolute;overflow:hidden;width:1px;height:1px;clip-path:inset(50%);padding:0;margin:0}
+#programme.arcade .askPilot{display:inline-block;font-size:15px;margin-left:21px;min-height:42px}
+#modal .questions{margin:18px 0 0}
+#modal .questions details{border-bottom:1px solid #7e4c2359}
+#modal .questions summary{font-size:17px;text-align:left}
+#modal .questions summary:after{color:#803420}
+#modal .questions p{font-size:16px}
+#programme.arcade :is(.roleText,#reviews>div:first-child,#pricing>div:first-child){position:absolute;left:54%;width:40%;top:50%;transform:translateY(-50%)}
+#programme.arcade #pricing>div:first-child{left:var(--pad)}
+#programme.arcade :is(#partners,#roles){color:var(--ink)}
+#programme.arcade .overline{margin-bottom:2svh}
+#programme.arcade :is(#partners,#roles) .overline{color:var(--wine)}
+#programme.arcade h2{font:normal min(6.78vw,11.4svh)/.9 film;letter-spacing:-.032em;text-align:left;color:inherit}
+#programme.arcade p{font:clamp(16px,1.36vw,23px)/1.43 var(--face);letter-spacing:-.018em;max-width:36ch;margin:2.5svh 0 3.5svh;text-wrap:pretty}
+#programme.arcade :is(#partners,#roles) p{color:#453727}
+#programme.arcade .playhead{display:block}
+#programme.arcade .playhead p{font-size:clamp(14px,1.22vw,21px);max-width:39ch;margin:1.8svh 0 2.2svh}
+#programme.arcade #roles h2{font-size:min(6.36vw,10.25svh)}
+#programme.arcade .screens{display:block;margin:0;width:95%;max-width:540px;border-bottom:1px solid #38291a77}
+#programme.arcade .screens article{display:block;transform:none;padding:0;text-align:left;border-top:1px solid #38291a77}
+#programme.arcade .screens .selectRole{display:flex;align-items:center;gap:1.36vw;text-align:left;font:clamp(16px,1.52vw,26px) var(--face);padding:1.22svh 0;width:100%;letter-spacing:-.025em}
+#programme.arcade .selectRole small{font-size:.65em}
+#programme.arcade .selectRole:is([aria-pressed=true],:hover){color:var(--wine)}
+#programme.arcade .selectRole:after{content:'+';margin-left:auto}
+#programme.arcade .chosen .selectRole:after{content:'−'}
+#programme.arcade .screens article:not(.chosen) :is(p,a,.stage){display:none}
+#programme.arcade .screens p{font-size:clamp(14px,1.13vw,19px);max-width:43ch;line-height:1.35;margin:.1svh 0}
+#programme.arcade .screens a{font-size:clamp(14px,1.1vw,19px);color:var(--wine);min-height:0;padding:1.1svh 0 1.7svh}
+#programme.arcade .stage{position:absolute;left:-27vw;top:50%;transform:translate(-50%,-50%);height:min(24vw,37svh);width:min(34vw,54svh);border:0;border-radius:0;background:none;box-shadow:none}
+#programme.arcade #partners{display:flex;justify-content:center;align-items:flex-start;flex-direction:column;padding-left:var(--pad)}
+#programme.arcade .lineup{display:block;margin:0;width:min(34vw,510px);border-bottom:1px solid #38291a77}
+#programme.arcade .lineup a{gap:0;width:100%;text-align:left;font:clamp(16px,1.6vw,28px) var(--face);letter-spacing:-.025em;min-height:0;padding:1.55svh 0;color:var(--ink);border-top:1px solid #38291a77}
+#programme.arcade .lineup a:after{content:'↗';margin-left:auto;font:1em var(--face)}
+#programme.arcade .lineup a:is(:hover,:focus-visible){color:var(--wine)}
+#programme.arcade .lineup br{display:none}
+#programme.arcade .noteNav button{border-color:#ffecbd99}
+#programme.arcade .noteNav button:hover{color:var(--ink)}
+#programme.arcade.narrow>section:before{content:'';position:absolute;inset:-10% 0;opacity:var(--apron);background:linear-gradient(transparent 45%,var(--desk) 51%,var(--desk));pointer-events:none}
+#programme.arcade.narrow>section>*{opacity:var(--type)}
+#programme.arcade.narrow #partners>*{position:relative}
+#programme.arcade.narrow #partners .lineup{width:min(85vw,48svh);max-width:450px}
+#programme.arcade.narrow #roles,#programme.arcade.narrow #partners{--desk:#faf1dc}
+#programme.arcade.narrow #reviews{--desk:#102f29}
+#programme.arcade.narrow #pricing{--desk:#1d130d}
+#programme.arcade.narrow :is(.roleText,#reviews>div:first-child,#pricing>div:first-child){width:89%;left:5.5%;top:54%;transform:none;text-align:center}
+#programme.arcade.narrow #pricing>div:first-child{top:49.5%}
+#programme.arcade.narrow :is(.overline,.noteNav){justify-content:center}
+#programme.arcade.narrow .overline{font-size:clamp(10px,1.37svh,14px);margin-bottom:1.32svh}
+#programme.arcade.narrow h2,#programme.arcade.narrow #roles h2{font-size:min(10.55vw,6.55svh);text-align:center;text-wrap:balance}
+#programme.arcade.narrow h2 br{display:none}
+#programme.arcade.narrow p{font-size:clamp(14px,1.91svh,20px);max-width:37ch;margin:1.55svh auto 2.1svh;line-height:1.35}
+#programme.arcade.narrow :is(.playhead p,.screens article:not(.chosen),.screens .selectRole){display:none}
+#programme.arcade.narrow .screens{margin:1.9svh auto 0;width:100%;border:0}
+#programme.arcade.narrow .screens article{border:0;text-align:center}
+#programme.arcade.narrow .screens h3{display:block;font:clamp(16px,2.2svh,23px) city;text-transform:none;color:var(--wine);margin:0}
+#programme.arcade.narrow .screens p{margin:1svh auto 0;max-width:38ch}
+#programme.arcade.narrow .screens a{justify-content:center;padding:1.3svh 0 0}
+#programme.arcade.narrow .stage{left:50%;top:-23svh;width:min(66vw,32svh);height:22svh}
+#programme.arcade.narrow .roleSwitch{display:flex;position:absolute;top:29%;left:3%;width:94%;transform:translateY(-50%);justify-content:space-between}
+#programme.arcade.narrow .roleSwitch button{background:#21180ef5;color:#ffdf9e;min-width:42px;width:42px;height:42px}
+#programme.arcade.narrow #roleCounter{position:absolute;left:50%;transform:translateX(-50%);top:calc(18.4svh + 21px);font-size:11px;color:var(--ink)}
+#programme.arcade.narrow #partners{justify-content:flex-start;align-items:center;text-align:center;padding:52svh 5vw 0}
+#programme.arcade.narrow .lineup{width:min(85vw,45svh)}
+#programme.arcade.narrow .lineup a{font-size:clamp(15px,2svh,23px);padding:1.13svh 0}
+#programme.arcade.narrow .askPilot{margin-left:14px;font-size:14px}
+@media(max-height:690px){
+ #programme.arcade.narrow :is(.roleText,#reviews>div:first-child,#pricing>div:first-child){top:50%}
+ #programme.arcade.narrow #partners{padding-top:50svh}
+ #programme.arcade.narrow #roleCounter{display:none}
+ #programme.arcade.narrow p{font-size:13px;margin:1.3svh auto}
+ #programme.arcade.narrow .overline{margin-bottom:.8svh}
+ #programme.arcade.narrow .lineup a{font-size:14px;padding:.92svh 0}
+ #programme.arcade.narrow .cta{font-size:13px;padding:0 11px;gap:8px;min-height:40px}
+ #programme.arcade.narrow .askPilot{margin-left:9px;font-size:13px}
+ #programme.arcade:not(.narrow) :is(.playhead p,.playhead .overline){display:none}
+ #programme.arcade:not(.narrow) .screens .selectRole{font-size:15px;padding:.91svh 0}
+ #programme.arcade:not(.narrow) p{font-size:14px}
+ #programme.arcade:not(.narrow) .screens p{font-size:13px}
+ #programme.arcade:not(.narrow) .cta{font-size:13px;min-height:38px;padding:0 12px}
+ #programme.arcade:not(.narrow) .askPilot{font-size:13px;margin-left:12px}
+}
+@media(max-height:520px) and (orientation:landscape){
+ #programme.arcade h2,#programme.arcade #roles h2{font-size:9svh}
+ #programme.arcade .overline{display:none}
+ #programme.arcade p{margin:1.7svh 0;line-height:1.23}
+ #programme.arcade .lineup a{font-size:14px;padding:1svh 0}
+}
+
+#programme.arcade.narrow #pricing>div:first-child{top:52%}
+#programme.arcade.narrow #roles:before{background:linear-gradient(transparent 43%,var(--desk) 49%,var(--desk))}
+#programme.arcade.narrow #pricing:before{background:linear-gradient(transparent 41%,var(--desk) 50%,var(--desk))}
+@media(max-height:690px){
+ #programme.arcade.narrow #pricing>div:first-child{top:51%}
+ #programme.arcade.narrow #partners{padding-top:51svh}
+ #programme.arcade.narrow #partners:before{background:linear-gradient(transparent 44%,var(--desk) 50%,var(--desk))}
+}

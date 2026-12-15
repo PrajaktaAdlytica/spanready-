@@ -1,0 +1,4 @@
+Chromium 159.0.8154.6
+1440 passed keyboard and drag plus scroll, pause, sign-in, return and demo
+390 passed tap and vertical touch scroll plus scroll, pause, sign-in, return and demo
+Fallback without WebGL passed

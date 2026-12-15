@@ -1,0 +1,5 @@
+const {chromium}=require('playwright'),assert=require('assert/strict');
+(async()=>{const b=await chromium.launch({executablePath:process.env.CHROME_BIN||undefined});
+try{for(const [width,height] of [[390,844],[1440,900]]){
+let p=await b.newPage({viewport:{width,height}});p.setDefaultTimeout(5000);await p.goto('file://'+process.cwd()+'/test.html');await p.waitForFunction(()=>window.stockReady?.());await p.evaluate(()=>scrollTo(0,H*story[2][1]));await p.waitForFunction(()=>active===2);await p.locator('#motion').click();await p.keyboard.press('PageDown');await p.waitForFunction(()=>active===3);const rect=await p.locator('.tapeCopy .frame').nth(3).boundingBox();assert(rect.width>0&&rect.x>0&&rect.x+rect.width<width);await p.locator('#motion').click();await p.waitForSelector('#reel3d');await p.locator('#reveal').click();await p.waitForTimeout(600);assert.equal(await p.locator('#source').textContent(),'S08–J04');await p.close();console.log('Static mode geometry and return to 3D passed at',width)
+}}finally{await b.close()}})()

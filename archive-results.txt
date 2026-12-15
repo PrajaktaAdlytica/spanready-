@@ -1,0 +1,9 @@
+Chromium 159.0.8154.6
+1440 900 passed. Four dashboard states, open reviewed case, reverse travel, bounds and no console/WebGL errors.
+390 844 passed. Four dashboard states, open reviewed case, reverse travel, bounds and no console/WebGL errors.
+768 1024 passed. Four dashboard states, open reviewed case, reverse travel, bounds and no console/WebGL errors.
+1280 720 passed. Four dashboard states, open reviewed case, reverse travel, bounds and no console/WebGL errors.
+320 568 passed. Four dashboard states, open reviewed case, reverse travel, bounds and no console/WebGL errors.
+1024 768 passed. Four dashboard states, open reviewed case, reverse travel, bounds and no console/WebGL errors.
+reduce fallback passed.
+offline fallback passed.

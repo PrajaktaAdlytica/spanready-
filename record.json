@@ -1,0 +1,35 @@
+{
+  "label": "DEMO · SIMULATED DATA",
+  "project": "North Reach",
+  "caseId": "HP-17",
+  "holdPoint": "Open",
+  "reviewer": "Maya Rao",
+  "decision": "Reviewed",
+  "issue": "Span mismatch",
+  "sourceDate": "14 Oct 2026",
+  "sourceRecords": {
+    "drawing": "BR-17 Rev C",
+    "bearing": "B04",
+    "signedSheet": "Span 07",
+    "photo": "IMG_004",
+    "tag": "S08–J04",
+    "channel": "CH-04",
+    "log": "HP-17-test.csv",
+    "station": "J04",
+    "photoTime": "10:02:14",
+    "displacementAtPhoto_mm": 0.62
+  },
+  "history": [
+    {
+      "time": "2026-12-15T15:12:34.753Z",
+      "action": "Reviewed",
+      "by": "Maya Rao"
+    },
+    {
+      "time": "2026-12-15T15:12:34.800Z",
+      "action": "Record exported",
+      "by": "Maya Rao"
+    }
+  ],
+  "notice": "Simulation only. No authorization to proceed."
+}

@@ -1,0 +1,12 @@
+{
+  "label": "DEMO · SIMULATED DATA",
+  "organization": "North Reach Asset Partnership (fictional)",
+  "budgetOwner": "Asset engineering director",
+  "dataOwner": "Project assurance lead",
+  "reviewOwner": "Maya Rao, instrumentation engineer (fictional)",
+  "baseline": "Manual reconciliation of the signed sheet against the approved drawing, tagged photos and logger export",
+  "scope": "20 completed hold points across two authorized projects",
+  "metrics": ["Incorrect links","Missed mismatches","False flags","Preparation time in minutes"],
+  "stage": "Example only. No buyer commitment or permission recorded.",
+  "nextAction": "Agree data access, reviewer scoring criteria and a funded pilot scope before starting."
+}

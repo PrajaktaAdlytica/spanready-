@@ -1,0 +1,20 @@
+Chromium 159.0.8154.6 8762825 bytes, local file
+[
+  'ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)',
+  {
+    triangles: 126109,
+    draws: 4,
+    bytes: 1779996,
+    chairs: 132,
+    pixels: 1296000
+  }
+]
+1440 900 passed. Hero and footer, Moon target, aisle and reverse match, passage into reel, return from dial.
+390 844 passed. Hero and footer, Moon target, aisle and reverse match, passage into reel, return from dial.
+768 1024 passed. Hero and footer, Moon target, aisle and reverse match, passage into reel, return from dial.
+320 568 passed. Hero and footer, Moon target, aisle and reverse match, passage into reel, return from dial.
+1920 840 passed. Hero and footer, Moon target, aisle and reverse match, passage into reel, return from dial.
+844 390 passed. Hero and footer, Moon target, aisle and reverse match, passage into reel, return from dial.
+Context loss switched to the illustrated theatre.
+reduce passed. Opened the demo.
+fallback passed. Opened the demo.

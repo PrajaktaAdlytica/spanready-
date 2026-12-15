@@ -1,0 +1,6 @@
+Chromium 159.0.8154.6
+1440 passed. Frame selection, inspection, reveal/review/reset, reverse, keyboard, reduced motion, return from workbench. No WebGL or console errors.
+390 passed. Frame selection, inspection, reveal/review/reset, reverse, keyboard, reduced motion, return from workbench. No WebGL or console errors.
+768 passed. Frame selection, inspection, reveal/review/reset, reverse, keyboard, reduced motion, return from workbench. No WebGL or console errors.
+1280 passed. Frame selection, inspection, reveal/review/reset, reverse, keyboard, reduced motion, return from workbench. No WebGL or console errors.
+No WebGL fallback passed.

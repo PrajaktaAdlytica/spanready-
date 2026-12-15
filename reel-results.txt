@@ -1,0 +1,4 @@
+Chromium 159.0.8154.6
+1440 passed keyboard + drag registration within 0.1px, reverse, pause, gallery exit, demo, return. No console or WebGL errors.
+390 passed tap + touch scroll registration within 0.1px, reverse, pause, gallery exit, demo, return. No console or WebGL errors.
+No-WebGL fallback passed.

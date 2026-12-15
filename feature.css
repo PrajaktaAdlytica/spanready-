@@ -1,0 +1,131 @@
+.midCopy,.reelNav{display:none}
+.playFilm{margin-top:20px;font-size:14px}
+.hasFilm{color:var(--ivory);background:#110d09}
+.hasFilm .mast{position:fixed;z-index:32;top:0;left:0;right:0;background:linear-gradient(#0e0b09ed,#0e0b0977 74%,transparent)}
+.hasFilm .mast>.row{min-height:clamp(62px,9.5svh,90px)}
+.hasFilm .railSpace{height:540svh;position:relative}
+.hasFilm .featureStage{position:sticky;top:0;width:100%;height:100svh;isolation:isolate;overflow:hidden;--near:5.35%;--side:52.5%}
+.hasFilm .optics,.hasFilm .featureStage:after,.hasFilm .scenery:before{position:absolute;inset:0;width:100%;height:100%;z-index:-3}
+.hasFilm .featureStage:after{content:'';background:linear-gradient(0deg,#090605fa,transparent 20%,transparent 86%,#0906056b);z-index:-1;pointer-events:none}
+.hasFilm .featureStage .scenery,.hasFilm .featureStage .hero,.hasFilm .featureStage .midCopy,.hasFilm .featureStage .useBlock{display:contents}
+.hasFilm .scenery:before{display:none}
+.hasFilm .featureStage:before,.hasFilm .optics+.scenery:after{content:"";position:absolute;inset:0;pointer-events:none;z-index:-2;background:linear-gradient(90deg,#060403ec 0,#0b0806b5 31%,#12080500 58%);opacity:calc(1 - var(--cross,0))}
+.hasFilm .optics+.scenery:after{transform:scaleX(-1);opacity:var(--cross,0)}
+.hasFilm :is(.prod0,.prod3) .featureStage:before{transform:scaleX(-1)}
+.hasFilm :is(.prod0,.prod3) .optics+.scenery:after{transform:none}
+.hasFilm :is(.prod0,.prod3) .featureStage{--near:52.5%;--side:5.35%}
+.hasFilm .featureStage :is(.heroCopy,.macro,.useBlock>div){position:absolute;left:var(--near);width:42%;top:48%;transform:translateY(-50%);animation:none;text-shadow:0 2px 15px #0e06033d;pointer-events:auto}
+.hasFilm .featureStage .useBlock>div{left:var(--side)}
+.hasFilm .featureStage :is(.heroCopy,.macro,.useBlock) .lbl{color:var(--tonic);margin:0 0 clamp(15px,2.55svh,29px);font-size:clamp(11px,.96vw,16px)}
+.hasFilm .featureStage h1{font:400 min(7.36vw,12.1svh)/.9 film;letter-spacing:-.029em;max-width:100%;text-wrap:balance}
+.hasFilm .featureStage .macro h2,.hasFilm .featureStage .useBlock h2{font:400 min(5.9vw,9.7svh)/.925 film;letter-spacing:-.025em;margin:0;max-width:100%;text-wrap:balance}
+.hasFilm .featureStage :is(.useBlock>div,.heroCopy,.macro) p{color:#f6e6cb;line-height:1.46;font-size:clamp(16px,min(1.41vw,2.41svh),23px);max-width:39ch;text-wrap:pretty;margin:clamp(14px,2.9svh,36px) 0 clamp(20px,3.5svh,45px)}
+.hasFilm .featureStage .useBlock>div p{margin-block:2.1svh;font-size:clamp(15px,min(1.32vw,2.21svh),22px);max-width:43ch}
+.hasFilm .featureStage .facts{border-top:1px solid #f6dfb94d;margin:2svh 0}
+.hasFilm .featureStage .pair{border-bottom:1px solid #f6dfb94d;font-size:clamp(14px,1.04vw,19px);padding:1.45svh 0}
+.hasFilm .featureStage .pair+.pair{border-top:none}
+.hasFilm .featureStage .pair span{color:#d6bc96}
+.hasFilm .featureStage .cluster{gap:clamp(14px,1.9vw,37px)}
+.hasFilm .featureStage .btn{color:var(--ink);text-shadow:none;font-size:clamp(14px,1.16vw,18px)}
+.hasFilm .featureStage .textBtn{color:var(--ivory);min-height:40px;font-size:clamp(14px,1.13vw,18px)}
+.hasFilm .featureStage :is(.useBlock,.macro) .textBtn,.hasFilm .textBtn:hover{color:var(--tonic)}
+.hasFilm .featureStage .chapterbar{position:absolute;bottom:0;left:5.35%;right:5.35%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:auto}
+.hasFilm .chapterbar a{padding:0;gap:1vw;min-height:8.35svh;font-size:clamp(13px,1.13vw,19px)}
+.hasFilm .featureStage .reelNav{position:absolute;display:flex;left:var(--near);width:40%;align-items:center;justify-content:space-between;bottom:11.7%;gap:12px;font-size:13px;color:#f6dfbe}
+.hasFilm .reelNav>div,.hasFilm .walkOn{display:flex;align-items:center;gap:6px}
+.hasFilm .reelNav [data-shot]{display:grid;place-items:center;height:36px;width:min(2.8vw,48px)}
+.hasFilm .reelNav [data-shot] span{display:block;width:100%;height:2px;background:#e6d1b990}
+.hasFilm .reelNav [aria-current=true] span,.hasFilm .reelNav [data-shot]:hover span{background:var(--tonic);height:4px}
+.hasFilm .reelNav .pauseFilm{width:34px;height:34px;border:1px solid #f6dfb97a;border-radius:50%;display:grid;place-items:center;margin-left:8px}
+.hasFilm .reelNav button:hover{color:var(--tonic)}
+.hasFilm .featureStage .object{position:absolute;left:calc(76.5% - var(--near));transform:translateX(-50%);margin:0;top:75.5%;width:42%;animation:none;max-width:640px;z-index:4}
+.hasFilm .featureStage .propControls{text-align:center;display:grid;justify-items:center;gap:9px}
+.hasFilm .propControls .keys{display:flex;justify-content:center;gap:6px}
+.hasFilm .propControls button{font-size:clamp(13px,1vw,17px);min-width:54px;min-height:38px;letter-spacing:0;border:1px solid #ffdfac75;background:#100908ab;border-radius:3px;padding:0 1vw}
+.hasFilm .propControls button:is(:hover,[aria-pressed=true]){background:var(--tonic);color:#160f09;border-color:var(--tonic)}
+.hasFilm .readout{font:clamp(12px,.94vw,16px) var(--mono);letter-spacing:.035em;color:#ffedc8;text-shadow:0 1px 6px #000}
+.hasFilm .prod1 .keys{width:75%}
+.hasFilm .propControls .scrub{margin:0;width:100%;height:30px;accent-color:var(--tonic)}
+.hasFilm .propControls .trace{display:none}
+.hasFilm .featureStage .shot{background:none;display:block;position:absolute;width:41%;top:50%;left:var(--near);translate:0 -50%;height:56%;border:0;border-radius:0;padding:0}
+.hasFilm .shot img,.hasFilm .shot figcaption{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.hasFilm .shot a{position:absolute;inset:0;display:block}
+.hasFilm .shot .lbl{position:absolute;top:calc(100% + 5svh);text-align:center;width:100%;text-shadow:0 2px 9px #000}
+.hasFilm .nextOffer{padding-block:clamp(56px,9svh,110px);background:linear-gradient(115deg,#392318,#21150e);border-block:1px solid #ad7b44}
+.hasFilm .foot{background:#120b08}
+.hasFilm .upright .featureStage{--near:5.5%;--side:5.5%}
+.hasFilm .upright .featureStage:before,.hasFilm .upright .optics+.scenery:after{background:linear-gradient(#080606e0,transparent 51%,transparent 71%,#100805c4 93%)}
+.hasFilm .upright .featureStage :is(.heroCopy,.macro,.useBlock>div){top:11svh;transform:none;width:89%;text-align:left}
+.hasFilm .upright .featureStage :is(.heroCopy,.macro,.useBlock) .lbl{font-size:clamp(10px,1.35svh,15px);margin-bottom:1.12svh}
+.hasFilm .upright .featureStage h1{font-size:min(12.6vw,6.57svh);line-height:.91}
+.hasFilm .upright .featureStage :is(.heroCopy,.macro,.useBlock>div) p{font-size:clamp(14px,1.9svh,20px);line-height:1.33;max-width:52ch;margin:1.43svh 0 1.6svh}
+.hasFilm .upright .featureStage .cluster{gap:4vw;flex-wrap:nowrap}
+.hasFilm .upright .featureStage .btn{min-height:43px;padding-inline:13px}
+.hasFilm .upright .featureStage .textBtn,.hasFilm .upright .featureStage .btn{font-size:clamp(13px,1.73svh,16px)}
+.hasFilm .upright .featureStage :is(.macro,.useBlock) h2{font-size:min(11vw,5.75svh)}
+.hasFilm .upright .featureStage .useBlock>div p{font-size:clamp(13px,1.78svh,20px);margin-block:1.1svh}
+.hasFilm .upright .featureStage .facts{margin:1svh 0 0}
+.hasFilm .upright .featureStage .pair{padding:.74svh 0;font-size:clamp(12px,1.6svh,16px);line-height:1.2}
+.hasFilm .upright .featureStage .object{left:50%;width:90%;top:78%;max-width:460px}
+.hasFilm .upright .propControls{gap:5px}
+.hasFilm .upright .propControls button{min-width:53px;min-height:37px;padding-inline:11px}
+.hasFilm .upright .featureStage .chapterbar{overflow-x:auto;scrollbar-width:none;display:flex;bottom:0}
+.hasFilm .upright .chapterbar a{font-size:13px;min-height:max(6.5svh,42px);white-space:nowrap;padding-inline:15px;box-shadow:none}
+.hasFilm .upright .chapterbar a.on{border-top:2px solid var(--tonic)}
+.hasFilm .upright .featureStage .reelNav{left:5%;width:90%;bottom:7%;font-size:12px}
+.hasFilm .upright .reelNav [data-shot]{width:26px}
+.hasFilm .upright .featureStage .shot{top:69%;width:88%;height:34%}
+.hasFilm .upright .shot .lbl{top:calc(100% + .4svh);font-size:10px}
+.hasFilm .tight.upright .featureStage h1{font-size:min(11.85vw,6.38svh)}
+.hasFilm .tight.upright .featureStage .heroCopy p{font-size:13px;line-height:1.24}
+.hasFilm .tight.upright .featureStage .heroCopy .cluster{gap:9px}
+.hasFilm .tight.upright .featureStage .cluster :is(.btn,.textBtn){font-size:12px;min-height:36px;gap:5px}
+.hasFilm .tight.upright .featureStage .object{top:76.6%}
+.hasFilm .tight.upright .featureStage .propControls button{min-height:31px}
+.hasFilm .tight.upright .featureStage .reelNav{bottom:7.4%}
+.hasFilm .tight.upright .featureStage .useBlock>div{top:10.7svh}
+.hasFilm .tight.upright .featureStage .useBlock h2{font-size:5.14svh}
+.hasFilm .tight.upright .featureStage .pair{font-size:11px;padding-block:3px}
+.hasFilm .low .featureStage .heroCopy h1{font-size:10.1svh}
+.hasFilm .low .featureStage .heroCopy p,.hasFilm .low .featureStage .macro p,.hasFilm .low .featureStage .useBlock>div p{font-size:13px;line-height:1.24;margin-block:1.6svh}
+.hasFilm .low .featureStage :is(.useBlock,.macro) h2{font-size:7.6svh}
+.hasFilm .low .featureStage .pair{font-size:11px;padding:3px 0}
+.hasFilm .low .featureStage .btn,.hasFilm .low .featureStage .textBtn{font-size:12px;min-height:32px}
+.hasFilm .low .featureStage .lbl{font-size:10px;margin-bottom:6px}
+.hasFilm .low .featureStage .chapterbar a{font-size:12px}
+.hasFilm .low .featureStage .propControls button{min-height:29px}
+.hasFilm .low .featureStage .object{top:74.9%}
+.hasFilm .low .featureStage .propControls{gap:4px}
+@media(max-width:940px){.hasFilm .chapterbar small{display:none}}
+.hasFilm .featureStage .useBlock{display:block;position:absolute;inset:0;pointer-events:none;margin:0;width:auto;padding:0}
+.hasFilm .featureStage .shot{pointer-events:auto}
+.hasFilm .featureStage .shot .lbl{top:calc(100% + 4svh);font-size:clamp(10px,.85vw,13px)}
+.hasFilm .reelNav{z-index:6}
+.hasFilm .chapterbar{z-index:7}
+.hasFilm .propControls:before{content:"";position:absolute;inset:-13px -4% -17px;pointer-events:none;z-index:-1;opacity:var(--macro,0);background:radial-gradient(ellipse 68% 95% at center,#0c0705 40%,transparent 75%)}
+.hasFilm .featureStage .readout{padding:4px 9px;background:rgb(18 11 7 / calc(var(--macro,0)*.82));border-radius:3px}
+.hasFilm .prod1 .propControls .keys{max-width:375px;background:rgb(18 11 7 / calc(var(--macro,0)*.87));padding:0 12px;border-radius:3px}
+.hasFilm .featureStage .chapterbar:before{position:absolute;content:'';inset:-4.8svh -7vw 0;pointer-events:none;background:linear-gradient(transparent,#0b08067d 45%);z-index:-1}
+.hasFilm .featureStage .macro:before{content:'';inset:-12svh -15% -12svh -18%;position:absolute;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at center,#100905b5,transparent 72%)}
+.hasFilm .upright .featureStage .shot .lbl{top:100%}
+.hasFilm .upright .featureStage .useBlock:before{content:'';position:absolute;inset:0;background:linear-gradient(#100b0999,#0c0807b3 36%,transparent 51%);pointer-events:none}
+.hasFilm .upright .featureStage .propControls{gap:3px}
+.hasFilm .upright .featureStage .object{top:77.5%}
+.hasFilm .upright .featureStage .shot{top:67.7%}
+.hasFilm .upright .chapterbar a{flex-shrink:0}
+.hasFilm .upright .chapterbar .on{box-shadow:inset 0 2px var(--tonic)}
+.hasFilm .featureStage :is(.heroCopy,.macro,.useBlock,.object)[inert],.hasFilm .featureStage [inert] *{pointer-events:none}
+.filmLoading .object{visibility:hidden}
+.hasFilm .upright .featureStage .chapterbar{overflow:visible;display:flex;justify-content:space-between;align-items:stretch;border-top:1px solid #ffefd59e}
+.hasFilm .upright .chapterbar a{display:flex;min-width:38px;justify-content:center;white-space:nowrap;flex:1;padding-inline:3px;border-top:0}
+.hasFilm .upright .chapterbar a.on{font-size:clamp(12px,3.38vw,15px);padding-inline:8px;flex:auto}
+.hasFilm .upright .chapterbar a:not(.on){font-size:0;gap:0}
+.hasFilm .upright .chapterbar a:not(.on) small{display:inline;font:13px var(--mono)}
+.hasFilm .upright .chapterbar .on small{display:none}
+.hasFilm .featureStage .useBlock:before{background:linear-gradient(#0e0907cb,#0c0807ba 38%,transparent 51%)}
+.hasFilm .tight.upright .featureStage .useBlock .textBtn{min-height:30px}
+.hasFilm .tight.upright .featureStage .useBlock .textBtn,.hasFilm .tight.upright .featureStage .pair{font-size:12px}
+.hasFilm .tight.upright .featureStage .shot{top:68.8%;height:32%}
+.hasFilm .tight.upright .featureStage .shot .lbl{font-size:9px}
+.hasFilm .low .featureStage .shot .lbl{font-size:9px;top:99%}
+.hasFilm .low .featureStage .reelNav{font-size:12px}

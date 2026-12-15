@@ -1,0 +1,2 @@
+1440 900 1 animated scroll, browser frame interval in milliseconds {"renderer":"ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)","median":16.69999999999999,"p95":16.700000000000045,"n":31,"load":287.6000000014901}
+390 844 2 animated scroll, browser frame interval in milliseconds {"renderer":"ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)","median":16.699999999999932,"p95":16.799999999999955,"n":31,"load":215.10000000149012}

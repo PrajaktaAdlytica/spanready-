@@ -1,0 +1,14 @@
+start 1440 900 live
+restored pricing [ 23886, 23886, 23886 ]
+forward and reverse 1440 [ 17.28, 20.57, 0 ]
+passed 1440 live []
+start 390 844 live
+restored pricing [ 22400, 22400, 22400 ]
+forward and reverse 390 [ 17.28, 20.57, 0 ]
+passed 390 live []
+start 390 844 reduce
+restored pricing [ 8157, 8157, 8070 ]
+passed 390 reduce []
+start 980 752 fallback
+restored pricing [ 15585, 15585, 15585 ]
+passed 980 fallback []

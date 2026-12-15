@@ -1,0 +1,12 @@
+start 1440 900 live
+credits [ 1440, 17, 11, 0 ]
+passed 1440 live
+start 390 844 live
+credits [ 390, 17, 11, -0.28125 ]
+passed 390 live
+start 390 844 reduce
+credits [ 390, 17, 11, 0.203125 ]
+passed 390 reduce
+start 980 752 fallback
+credits [ 980, 17, 11, -0.125 ]
+passed 980 fallback

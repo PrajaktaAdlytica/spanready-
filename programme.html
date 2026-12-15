@@ -1,0 +1,78 @@
+<div id="programme">
+<section id="roles" class="bill" aria-labelledby="roleTitle">
+ <div class="playhead"><div><div class="overline">Solutions &nbsp; / &nbsp; Use cases</div><h2 id="roleTitle">Read the <br>whole frame.</h2></div>
+ <p>SpanReady uses AI to compare drawings, photos and sensor logs. Choose a role to see what each reviewer checks.</p></div>
+ <div class="screens">
+ <article>
+  <button class="stage" aria-pressed="false" aria-label="Reveal the channel comparison">
+   <svg viewBox="0 0 400 225" aria-hidden="true">
+    <defs><pattern id="graphGrid" width="21" height="21" patternUnits="userSpaceOnUse"><path d="M0 21V0H21" fill="none" stroke="#b4d0a5" opacity=".27"/></pattern></defs>
+    <path d="M0 0H400V225H0Z" fill="#133e39"/><path d="M0 0H400V225H0Z" fill="url(#graphGrid)"/>
+    <g fill="#ffeabb" font-family="monospace" font-size="13"><text x="42" y="39">LOG  /  CH-04</text><text x="285" y="39">10:02:14</text><text x="42" y="198">J04</text><text x="283" y="198">0.62 mm</text></g>
+    <path d="M42 163H358M42 52V163" stroke="#f5e4cc" fill="none" opacity=".7"/>
+    <path class="graphLine" d="M42 150L73 144L104 147L135 130L166 122L197 118L228 98L259 81L290 77L321 73L352 66" stroke="#ffd080" stroke-width="3" fill="none" pathLength="1"/>
+    <path d="M259 53V163" stroke="#ffe8b6" stroke-dasharray="3 5"/><circle cx="259" cy="81" r="7" stroke="#ffdeae" stroke-width="3" fill="#a3351a"/>
+   </svg>
+   <span class="drape"></span><span class="drape second"></span><span class="numeral">01</span>
+  </button>
+  <h3>Instrumentation</h3><p>Trace CH-04 to J04 in the log, then check the full station tag in the photo.</p>
+  <a href="#/channel-reconciliation">Compare channels <svg><use href="#arrow"/></svg></a>
+ </article>
+ <article>
+  <button class="stage" aria-pressed="false" aria-label="Reveal the full station tag">
+   <img src="@@FRAME3@@" alt="Simulated station tag S08–J04">
+   <svg class="cropCorners" viewBox="0 0 400 225" aria-hidden="true"><path d="M58 91V41H108M292 41H342V91M58 134V184H108M292 184H342V134" fill="none" stroke="#fff5d3" stroke-width="2"/></svg>
+   <span class="drape"></span><span class="drape second"></span><span class="numeral">02</span>
+  </button>
+  <h3>Temporary works</h3><p>The sheet says Span 07. The full photo says Span 08. Keep HP-17 open for review.</p>
+  <a href="#/hold-point-review">Review the hold point <svg><use href="#arrow"/></svg></a>
+ </article>
+ <article>
+  <button class="stage" aria-pressed="false" aria-label="Reveal the handover record">
+   <svg viewBox="0 0 400 225" aria-hidden="true">
+    <path d="M0 0H400V225H0Z" fill="#d3ac6e"/><path d="M45 25L330 0L350 225H63Z" fill="#846138"/><path d="M55 16H350V225H55Z" fill="#f8e8c6"/>
+    <g fill="#35261a"><text x="76" y="56" font-family="film" font-size="30">HANDOVER PACK</text><text x="313" y="49" font-family="monospace" font-size="12">04</text>
+    <g font-size="14" font-family="monospace"><text x="76" y="95">BR-17   · Rev C</text><text x="76" y="127">CH-04   · Test log</text><text x="76" y="159">IMG_004 · Photo</text><text x="76" y="191">HP-17   · Review</text></g></g>
+    <path d="M76 67H330M76 106H330M76 138H330M76 170H330M76 202H330" stroke="#846138" opacity=".47"/>
+    <g transform="rotate(-15 288 148)"><g class="stampOpen" fill="#a03220"><circle cx="288" cy="148" r="46" fill="#f8e8c6" stroke="#a03220" stroke-width="4"/><circle cx="288" cy="148" r="39" stroke="#a03220" fill="none"/><text x="288" text-anchor="middle" y="160" font-size="36" font-family="film">OPEN</text></g></g>
+   </svg>
+   <span class="drape"></span><span class="drape second"></span><span class="numeral">03</span>
+  </button>
+  <h3>Project assurance</h3><p>Keep the reviewer’s finding and the open hold point together in the handover pack.</p>
+  <a href="#/handover-pack">Explore the pack <svg><use href="#arrow"/></svg></a>
+ </article>
+ </div>
+ <div class="billEnd"><span>Demo · Simulated data</span><button data-route="use-cases">All use cases ↗</button></div>
+</section>
+<section id="partners" aria-labelledby="partnersTitle">
+ <div class="overline">Pilot teams</div><h2 id="partnersTitle">Bring two <br>projects.</h2><p>We’re inviting teams with signed records for 20 completed hold points.</p>
+ <div class="lineup">
+ <a href="#/pilot"><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M4 50V18L28 6L52 18V50M14 50V24L28 17L42 24V50M24 50V31H32V50"/></svg>Bridge asset<br>owners</a>
+ <a href="#/pilot"><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M3 11H53L44 22H12ZM3 45H53L44 34H12ZM28 22V34"/></svg>Specialist<br>contractors</a>
+ <a href="#/pilot"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="21"/><path d="M0 28H15L24 16L32 40L41 28H56"/></svg>Measurement<br>specialists</a>
+ </div>
+</section>
+<section class="bill feedback" id="reviews" aria-labelledby="reviewTitle">
+ <div><div class="overline">Customer reviews</div><h2 id="reviewTitle">Field notes.</h2><p>What did the reviewer spot? These are fictional examples while we recruit our first pilot teams.</p>
+ <div class="noteNav"><button aria-label="Previous example" data-note="-1"><svg><use href="#arrow"/></svg></button><span id="noteIndex">01 / 03</span><button aria-label="Next example" data-note="1"><svg><use href="#arrow"/></svg></button></div></div>
+ <div class="paperStack"><div class="reviewLeaf" aria-live="polite" aria-atomic="true">
+ <div class="leafLine">Fictional feedback <span id="noteNumber">No. 01</span></div>
+ <blockquote id="noteBody"></blockquote><div id="noteRole"></div><div class="leafLine"><span>Case HP-17</span><svg class="reviewWord" role="img" aria-label="SpanReady"><use href="#serifName"/></svg></div>
+ </div></div>
+</section>
+<section class="bill prices" id="pricing" aria-labelledby="pricingTitle">
+ <div><div class="overline">Pricing &nbsp; / &nbsp; Research preview</div><h2 id="pricingTitle">Start with a <br>paid pilot.</h2><p>The proposed annual price covers the software. We’ll quote the Channel Reconciliation pilot separately once we agree on scope.</p>
+ <button class="cta" data-route="pilot">Request a paid pilot <svg><use href="#arrow"/></svg></button></div>
+ <div class="stub">
+ <div class="stubMain"><div class="leafLine">Annual software <span>Proposed</span></div>
+ <div class="cost"><span>US$</span>60,000<small>/ year</small></div>
+ <p>Indicative annual price. The billing unit, implementation costs and renewal terms are still open for discussion.</p></div>
+ <div class="stubSide" aria-hidden="true"><svg><use href="#brand"/></svg><i></i>SR 0020</div>
+ </div>
+ <div class="questions">
+ <details><summary>What do we need for a pilot?</summary><p>A budget owner, permission to use the selected records and a named reviewer. Agree on the current process and scoring rules before the comparison.</p></details>
+ <details><summary>How will we measure the results?</summary><p>Run both reviews on the same 20 completed hold points. Count incorrect links, missed mismatches and false flags, then compare preparation time in minutes. <a class="under" href="#/pilot">See the scorecard</a>.</p></details>
+ <details><summary>Can SpanReady release a hold point?</summary><p>No. Qualified engineers retain control of the work. The software can flag a discrepancy and record the review. It cannot command a lift or authorize release.</p></details>
+ </div>
+</section>
+</div>
