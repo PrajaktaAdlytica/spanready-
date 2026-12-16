@@ -1,21 +1,24 @@
 let galleryWalk=-1,galleryRole=1,galleryFlip=-10000,galleryPrevious=0;
-const arcadeStops=[0,2.84,4.92,7.08,9.26,13.24];
+const arcadeStops=[0,2.84,4.92,7.00,9.16,11.34,15.32];
 const galleryOn=()=>!!(motion&&window.arcadeReady?.());
 const narrowGallery=()=>W/H<1.1;
 function galleryMeasure(){
- const scaled=(arcadeStops[5]+story[5][1])*H;
+ const scaled=(arcadeStops[6]+story[5][1])*H;
  inserted=scaled-story[6][1]*H;
  finalY=scaled;
  anchors=story.slice(0,6).map((s,i)=>[s[0],sceneY(i),i]);
- Object.keys(extraNames).slice(0,4).forEach((id,i)=>anchors.push([extraNames[id],pilotY+arcadeStops[i+1]*H,id]));
+ Object.keys(extraNames).slice(0,5).forEach((id,i)=>anchors.push([extraNames[id],pilotY+arcadeStops[i+1]*H,id]));
  endMeasure();
  const narrow=narrowGallery();
  programme.classList.toggle('narrow',narrow);
 }
 function galleryClock(y){
  const delta=(y-pilotY)/H;
- let index=0;while(index<4&&delta>arcadeStops[index+1])index++;
- galleryWalk=index+clamp((delta-arcadeStops[index])/(arcadeStops[index+1]-arcadeStops[index]));
+ let index=0;while(index<5&&delta>arcadeStops[index+1])index++;
+ const position=index+clamp((delta-arcadeStops[index])/(arcadeStops[index+1]-arcadeStops[index]));
+ // Hold the camera between the role viewer and the pilot scene for the portraits.
+ galleryWalk=position-Math.min(1,Math.max(0,position-1.5));
+ galleryPosition=position;
  if(delta<0){galleryWalk=-1;return y/H}
  // Map the existing dial and auditorium to the two ends of the cutting table.
  if(galleryWalk<.83)return story[5][1]+1.878*galleryWalk/.83;
@@ -23,13 +26,14 @@ function galleryClock(y){
  return story[5][1]+mix(1.878,story[6][1]-story[5][1],clamp((galleryWalk-4.533)/.467))
 }
 let galleryClosed=false;
-const panes=['roles','partners','reviews','pricing'].map($);
+let galleryPosition=-1;
+const panes=['roles','spanPeople','partners','reviews','pricing'].map($);
 function showGallery(){
- const u=galleryWalk;
- programme.toggleAttribute('inert',u<.73||u>4.25);
- for(let i=0;i<4;i++){
+ const u=galleryPosition;
+ programme.toggleAttribute('inert',u<.73||u>5.25);
+ for(let i=0;i<panes.length;i++){
   const d=u-i-1;
-  const v=smooth(clamp((d+(i===0?.146:.205))/(i===0?.099:.117)))*(1-smooth(clamp((d-.11)/(i===3?.095:.11))));
+  const v=smooth(clamp((d+(i===0?.146:.205))/(i===0?.099:.117)))*(1-smooth(clamp((d-.11)/(i===4?.095:.11))));
   const el=panes[i];
   el.inert=v<.52;
   const apron=smooth(clamp((d+.315)/.12))*(1-smooth(clamp((d-.213)/.112)));

@@ -34,7 +34,7 @@ function houseStamp(text){
  return '<div class="houseStamp">'+label(text)+'<svg aria-hidden="true"><use href="#brand"/></svg></div>'
 }
 function logo(){return '<a href="#/" class="logo" aria-label="SpanReady home">'+houseSignature()+'</a>'}
-const studio=$('studio'),titles={pricing:'Pricing',demo:'Channel Reconciliation',about:'About',contact:'Contact',pilot:'Paid pilot',privacy:'Privacy','use-cases':'Use cases','sign-in':'Sign in'};
+const studio=$('studio'),titles={team:'Team',pricing:'Pricing',demo:'Channel Reconciliation',about:'About',contact:'Contact',pilot:'Paid pilot',privacy:'Privacy','use-cases':'Use cases','sign-in':'Sign in'};
 let route='',resume=0,caseID=0,source=0,point=7,photoOpen=false,station=4,folderTab=0;
 const events={};
 function count(name){events[name]=(events[name]||0)+1}
@@ -149,6 +149,7 @@ function scorecard(){
  return '<div class="score">'+houseStamp('Evaluation scorecard')+'<h2>Compare the same cases.</h2><p>Use the same 20 hold points for both reviews. Agree on scoring and acceptable errors before starting.</p><div class="matrix"><b>Measure</b><b>Current process</b><b>SpanReady</b>'+['Incorrect links','Missed mismatches','False flags','Prep time (min)'].map((t,i)=>'<span>'+t+'</span>'+[0,1].map(j=>'<input type="number" min="0" step="'+(i===3?'0.1':'1')+'" placeholder="—" aria-label="'+t+' '+(j?'SpanReady':'current process')+'">').join('')).join('')+'</div>'+button('score',icon('export')+' Download scorecard','btn pale')+'<p class="fine" role="status" id="scored">Blank values stay unmeasured.</p></div>'
 }
 function info(p){
+ if(p==='team')return '<main>'+spanTeam(true)+'</main>';
  if(p==='use-cases')return useCasesPage();
  if(p==='pricing')return pricingPage();
  if(p==='sign-in')return '<main class="login"><div class="moonStage"><img alt="Lunar projection" src="@@MOON@@"><div class="observatory" aria-hidden="true"><svg><use href="#brand"/></svg></div></div><div>'+label(mark)+'<h1>Review workspace</h1><p>Try the workbench as an assigned reviewer. No password or account is needed for this local preview.</p>'+link('demo','Continue as demo reviewer '+icon('arrow'),'btn primary')+'</div></main>';
@@ -159,7 +160,7 @@ function info(p){
 }
 let draft=null;
 $('skipMain').onclick=()=>{
- const block=route?studio.querySelector('main'):credits.contains(document.activeElement)||chapter===11?credits:chapter>=6&&chapter<=9?$(anchors[chapter][2]):beats[Math.max(0,active)];
+ const block=route?studio.querySelector('main'):credits.contains(document.activeElement)||chapter===12?credits:chapter>=6&&chapter<=10?$(anchors[chapter][2]):beats[Math.max(0,active)];
  const dest=block.querySelector('h1:not([inert] *),h2:not([inert] *),button:not([inert] *)')||block;
  if(!dest.matches('button'))dest.tabIndex=-1;
  dest.focus({preventScroll:true});

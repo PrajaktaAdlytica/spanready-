@@ -1,6 +1,7 @@
 // Natural-height programme between the pilot scene and the iris shot.
 const programme=$('programme'),credits=$('credits');
-const extraNames={roles:'Use cases',partners:'Pilot teams',reviews:'Customer reviews',pricing:'Pricing',credits:'Footer'};
+$('spanPeople').innerHTML=spanTeam();
+const extraNames={roles:'Use cases',spanPeople:'Team',partners:'Pilot teams',reviews:'Customer reviews',pricing:'Pricing',credits:'Footer'};
 let inserted=0,finalY=0,pilotY=0,anchors=[],chapter=-1,pendingJump='';
 const sceneY=i=>(motion?story[i][1]:i)*H+(i===6?inserted:0);
 // The screen is exchanged behind the closed drape. Extra height is native scroll.
@@ -101,23 +102,23 @@ function storyClock(y){
 }
 function updatePager(a){
  const y=scrollY;endFrame(y);
- let c=a===6?10:a;
+ let c=a===6?11:a;
  if(galleryOn()){
   showGallery();
-  if(y>pilotY)c=(motion?curtainCue>.5:y>finalY+.46*H)?11:5+Math.round(galleryWalk);
+  if(y>pilotY)c=(motion?curtainCue>.5:y>finalY+.46*H)?12:5+Math.round(galleryPosition);
   document.body.classList.toggle('readingBill',false);
  }else{
  if(y>pilotY+H*.56&&y<(motion?finalY-1.3*H:finalY-.5*H)){
-  c=6;while(c<9&&y+.22*H>=anchors[c+1][1])c++;
- }else if((motion?curtainCue>.5:y>finalY+.46*H))c=11;
+  c=6;while(c<10&&y+.22*H>=anchors[c+1][1])c++;
+ }else if((motion?curtainCue>.5:y>finalY+.46*H))c=12;
  document.body.classList.toggle('readingBill',y>pilotY+H*.06&&y<programme.offsetTop+programme.offsetHeight-H*.03||(!motion&&y>finalY+.08*H));
  if(motion&&a===5)beats[5].inert=y>pilotY+H*.6;
  if(motion&&a===6)beats[6].inert=y>finalY+H*.3;
  if(motion&&a===5){
   const progress=(i)=>smooth(clamp((y-anchors[i][1]+.68*H)/(.73*H)));
   programme.style.setProperty('--enter',1-progress(6));
-  programme.style.setProperty('--note',1-progress(8));
-  programme.style.setProperty('--price',1-progress(9));
+  programme.style.setProperty('--note',1-progress(9));
+  programme.style.setProperty('--price',1-progress(10));
  }
  }
  if(motion&&a===6)beats[6].inert=curtainCue>.14;
@@ -125,8 +126,8 @@ function updatePager(a){
  chapter=c;
  steps.forEach((b,j)=>b.setAttribute('aria-current',String(j===c)));
  $('index').textContent=String(c+1).padStart(2,'0')+' / '+steps.length;
- $('next').querySelector('span').textContent=c===11?'Back to start':c===0?'Scroll to explore':c>=5?anchors[c+1][0]:'Next scene';
- $('next').querySelector('svg').style.transform=c===11?'rotate(-90deg)':'rotate(90deg)';
+ $('next').querySelector('span').textContent=c===12?'Back to start':c===0?'Scroll to explore':c>=5?anchors[c+1][0]:'Next scene';
+ $('next').querySelector('svg').style.transform=c===12?'rotate(-90deg)':'rotate(90deg)';
 }
 function jumpTo(key){
  if(modal.open)modal.close();

@@ -1,0 +1,75 @@
+.people-study {
+  --people-accent: #efc78a;
+  background: #291b18;
+  color: #fff4de;
+  padding: clamp(60px, 7vw, 116px) clamp(20px, 6vw, 108px);
+  text-align: left;
+}
+.people-study.people-page { padding-top: clamp(125px, 11vw, 185px); min-height: 85svh; }
+.people-study .people-wrap { max-width: 1260px; margin-inline: auto; }
+.people-study .people-heading { margin-bottom: clamp(26px, 3.5vw, 58px); }
+.people-study .people-label {
+  margin: 0 0 16px;
+  color: var(--people-accent);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.3;
+  text-transform: uppercase;
+  letter-spacing: .11em;
+}
+.people-study :is(h1,h2,h3) {
+  margin: 0;
+  font-family: film, Georgia, serif;
+  color: inherit;
+  font-weight: 400;
+  text-wrap: balance;
+  max-width: none;
+  letter-spacing: -.035em;
+  line-height: 1.06;
+  font-size: clamp(34px, 5vw, 78px);
+}
+.people-study .people-row { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(25px, 2.8vw, 44px); }
+.people-study article { min-width: 0; margin: 0; }
+.people-study .people-photo { aspect-ratio: 1; overflow: hidden; }
+.people-study .people-photo img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .45s ease; }
+.people-study .people-text { padding-top: 21px; }
+.people-study .people-text :is(h2,h3) { font-size: clamp(24px,2.35vw,38px); letter-spacing: -.022em; }
+.people-study .people-text p { font-size: 17px; line-height: 1.55; margin: 14px 0 0; max-width: 42ch; color: inherit; }
+.people-study .people-tail { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px 18px; margin-top: 32px; }
+.people-study .people-tail small { color: inherit; font-size: 13px; opacity: .84; }
+.people-study .people-tail a { display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 600; color: var(--people-accent); gap: 10px; }
+.people-tail a span { transition: transform .25s ease; }
+.people-tail a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.people-tail a:is(:hover,:focus-visible) span { transform: translateX(5px); }
+@media (hover: hover) { .people-study article:hover img { transform: scale(1.035); } }
+@media(max-width: 700px) { .people-study .people-row { grid-template-columns: 1fr; } }
+
+.people-study { background-image: radial-gradient(ellipse at 50% 30%, #68332a, transparent 74%); font-family: body, sans-serif; }
+.people-study .people-heading, .people-study .people-text { text-align: center; }
+.people-study .people-photo { box-shadow: 0 0 0 5px #291b18,0 0 0 6px #d2a468; transition: box-shadow .35s; }
+.people-study article:hover .people-photo { box-shadow: 0 0 0 5px #291b18,0 0 0 7px #f8d898,0 8px 36px #e29c6555; }
+#programme #spanPeople { width: 100%; padding: 0; }
+#programme.arcade #spanPeople { pointer-events: auto; }
+#programme.arcade #spanPeople .people-study { display: grid; align-items: center; height: 100%; padding: 9svh 7vw; }
+#spanPeople .people-wrap { width: min(100%,124svh); }
+#spanPeople .people-heading h2 { font: 400 clamp(28px,5.5svh,66px)/1 film,serif; color: #fff4de; }
+#spanPeople .people-heading { margin-bottom: 4svh; }
+#spanPeople .people-text h3 { font: 400 clamp(18px,3svh,32px)/1.04 film,serif; color: #fff4de; }
+#spanPeople .people-tail { margin-top: 3svh; }
+#programme.arcade #spanPeople .people-row { grid-template-columns: repeat(3,minmax(0,1fr)); }
+@media (max-width:700px) and (min-height:530px) {
+ #programme.arcade #spanPeople .people-row { grid-template-columns: 1fr; gap: 3svh; }
+ #programme.arcade #spanPeople article { display: grid; grid-template-columns: min(32vw,14svh) 1fr; gap: 22px; align-items: center; }
+ #programme.arcade #spanPeople .people-text { padding: 0; text-align: left; }
+}
+@media(max-height:529px) {
+ #programme.arcade #spanPeople .people-wrap { width: min(100%,118svh); }
+ #spanPeople .people-photo { max-width: 28svh; margin: auto; }
+ #spanPeople .people-text { padding-top: 10px; }
+ #spanPeople .people-text h3 { font-size: 15px; }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  .people-study *, .people-study *::before, .people-study *::after { transition: none !important; }
+  .people-study article:hover img, .people-tail a span { transform: none !important; }
+}
